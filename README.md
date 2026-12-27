@@ -34,6 +34,7 @@ Next, I'll speed it up, improve the UI, and go back to those neighbors. Stay tun
 **Backend**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-437291?style=flat-square&logo=openjdk&logoColor=white)
 ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
@@ -50,7 +51,7 @@ Next, I'll speed it up, improve the UI, and go back to those neighbors. Stay tun
 |---|---|---|---|
 | **[ChagokChagok](https://github.com/8t-truck/infra-cloud-portfolio/tree/HEAD/차곡차곡)** | Sep&nbsp;2026&nbsp;–<br>present | Shared parking for small apartment buildings | Team lead, backend, deployment |
 | **[InfraStruct](https://github.com/InfraTect/InfraStruct)** | Aug&nbsp;2026&nbsp;–<br>present | Infrastructure as code in Java | Planning and validation modules |
-| **[Marshmallow](https://github.com/MarshMallow-Organization)** | Jul&nbsp;2026&nbsp;–<br>Sep&nbsp;2026 | Stock trading journal linked to a brokerage API | Trading diary API and screens, deployment pipeline |
+| **[Marshmallow](https://github.com/MarshMallow-Organization)** | Jul&nbsp;2026&nbsp;–<br>Sep&nbsp;2026 | Stock trading journal linked to a brokerage API | Team lead, trading diary API and screens, deployment pipeline |
 | **[Classic&nbsp;Daramg](https://github.com/classic-daramg)** | Aug&nbsp;2025&nbsp;–<br>Mar&nbsp;2026 | Community for classical music fans | Frontend |
 | **[MyStudio](https://github.com/8t-truck/MyStudio)** | Dec&nbsp;2026&nbsp;–<br>present | A coding test IDE made just for me. I use it myself and keep fixing it one thing at a time. | Personal project, coded with AI tools |
 | **[Server&nbsp;ER](https://github.com/8t-truck/linux-exercise)** | Dec&nbsp;2026 | Practice site for diagnosing Linux server failures | Personal project |
