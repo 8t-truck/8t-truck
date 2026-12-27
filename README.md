@@ -46,9 +46,11 @@ Next, I'll speed it up, improve the UI, and go back to those neighbors. Stay tun
 
 ### Projects
 
-| Project | What it is | My part |
-|---|---|---|
-| **[ChagokChagok](https://github.com/8t-truck/infra-cloud-portfolio/tree/HEAD/차곡차곡)** | Shared parking for small apartment buildings | Team lead, backend, deployment |
-| **[InfraStruct](https://github.com/InfraTect/InfraStruct)** | Infrastructure as code in Java (in progress) | Planning and validation modules |
-| **[MyStudio](https://github.com/8t-truck/MyStudio)** | A coding test IDE made just for me. I use it myself and keep fixing it one thing at a time. | Personal project, coded with AI tools |
-| **[Server ER](https://github.com/8t-truck/linux-exercise)** | Practice site for diagnosing Linux server failures | Personal project |
+| Project | Period | What it is | My part |
+|---|---|---|---|
+| **[ChagokChagok](https://github.com/8t-truck/infra-cloud-portfolio/tree/HEAD/차곡차곡)** | Sep&nbsp;2026&nbsp;–<br>present | Shared parking for small apartment buildings | Team lead, backend, deployment |
+| **[InfraStruct](https://github.com/InfraTect/InfraStruct)** | Aug&nbsp;2026&nbsp;–<br>present | Infrastructure as code in Java | Planning and validation modules |
+| **[Marshmallow](https://github.com/MarshMallow-Organization)** | Jul&nbsp;2026&nbsp;–<br>Sep&nbsp;2026 | Stock trading journal linked to a brokerage API | Trading diary API and screens, deployment pipeline |
+| **[Classic&nbsp;Daramg](https://github.com/classic-daramg)** | Aug&nbsp;2025&nbsp;–<br>Mar&nbsp;2026 | Community for classical music fans | Frontend |
+| **[MyStudio](https://github.com/8t-truck/MyStudio)** | Dec&nbsp;2026&nbsp;–<br>present | A coding test IDE made just for me. I use it myself and keep fixing it one thing at a time. | Personal project, coded with AI tools |
+| **[Server&nbsp;ER](https://github.com/8t-truck/linux-exercise)** | Dec&nbsp;2026 | Practice site for diagnosing Linux server failures | Personal project |
